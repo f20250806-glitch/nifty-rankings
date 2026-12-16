@@ -3,19 +3,19 @@
     "ticker": "COALINDIA.NS",
     "name": "COAL INDIA LTD",
     "sector": "Energy",
-    "price": 385.9,
-    "score": 90.28,
+    "price": 382.2,
+    "score": 89.81,
     "category": "Non-Banking",
     "metrics": {
       "roe": 28.33,
       "roa": 7.26,
-      "pe": 7.13,
-      "pb": 1.87,
-      "ev_ebitda": 4.3,
+      "pe": 7.06,
+      "pb": 1.85,
+      "ev_ebitda": 4.26,
       "growth": 64.2,
       "margins": 23.74,
       "de": 12.0,
-      "momentum": 1.61
+      "momentum": 0.05
     },
     "rank": 1,
     "percentiles": {
@@ -27,26 +27,26 @@
       "growth": 93.9,
       "margins": 75.5,
       "de": 61.2,
-      "momentum": 46.9
+      "momentum": 44.9
     }
   },
   {
     "ticker": "JSWSTEEL.NS",
     "name": "JSW STEEL LIMITED",
     "sector": "Basic Materials",
-    "price": 1325.7,
-    "score": 78.36,
+    "price": 1312.5,
+    "score": 78.16,
     "category": "Non-Banking",
     "metrics": {
       "roe": 31.93,
       "roa": 7.18,
-      "pe": 11.35,
-      "pb": 2.86,
-      "ev_ebitda": 9.8,
+      "pe": 11.23,
+      "pb": 2.83,
+      "ev_ebitda": 9.87,
       "growth": 20.7,
       "margins": 18.7,
       "de": 62.0,
-      "momentum": 20.93
+      "momentum": 20.68
     },
     "rank": 2,
     "percentiles": {
@@ -58,26 +58,26 @@
       "growth": 55.1,
       "margins": 59.2,
       "de": 38.8,
-      "momentum": 89.8
+      "momentum": 85.7
     }
   },
   {
     "ticker": "ICICIBANK.NS",
     "name": "ICICI BANK LTD.",
     "sector": "Financial Services",
-    "price": 1644.2,
-    "score": 76.93,
+    "price": 1633.3,
+    "score": 77.23,
     "category": "Banking & Finance",
     "metrics": {
       "roe": 16.49,
       "roa": 2.1,
-      "pe": 20.19,
-      "pb": 3.02,
+      "pe": 20.06,
+      "pb": 3.0,
       "ev_ebitda": 0,
       "growth": 15.8,
       "margins": 0.0,
       "de": 0,
-      "momentum": 22.87
+      "momentum": 23.3
     },
     "rank": 3,
     "percentiles": {
@@ -96,81 +96,81 @@
     "ticker": "AXISBANK.NS",
     "name": "AXIS BANK LIMITED",
     "sector": "Financial Services",
-    "price": 1451.0,
-    "score": 76.9,
+    "price": 1440.0,
+    "score": 76.64,
     "category": "Banking & Finance",
     "metrics": {
       "roe": 13.88,
       "roa": 1.56,
-      "pe": 15.14,
-      "pb": 1.95,
+      "pe": 15.03,
+      "pb": 1.94,
       "ev_ebitda": 0,
       "growth": 21.1,
       "margins": 0.0,
       "de": 0,
-      "momentum": 19.95
+      "momentum": 19.4
     },
     "rank": 4,
     "percentiles": {
       "roe": 36.7,
       "roa": 6.1,
-      "pe": 77.6,
+      "pe": 79.6,
       "pb": 83.7,
       "ev_ebitda": 0.0,
       "growth": 61.2,
       "margins": 0.0,
       "de": 100.0,
-      "momentum": 85.7
+      "momentum": 83.7
     }
   },
   {
-    "ticker": "SBIN.NS",
-    "name": "STATE BANK OF INDIA",
-    "sector": "Financial Services",
-    "price": 1099.2,
-    "score": 74.04,
-    "category": "Banking & Finance",
+    "ticker": "TECHM.NS",
+    "name": "TECH MAHINDRA LIMITED",
+    "sector": "Technology",
+    "price": 945.0,
+    "score": 73.71,
+    "category": "Non-Banking",
     "metrics": {
-      "roe": 14.67,
-      "roa": 1.15,
-      "pe": 11.29,
-      "pb": 1.51,
-      "ev_ebitda": 0,
-      "growth": 7.8,
-      "margins": 0.0,
-      "de": 0,
-      "momentum": 17.27
+      "roe": 19.19,
+      "roa": 11.42,
+      "pe": 30.38,
+      "pb": 5.64,
+      "ev_ebitda": 16.33,
+      "growth": 15.6,
+      "margins": 16.24,
+      "de": 7.0,
+      "momentum": 21.36
     },
     "rank": 5,
     "percentiles": {
-      "roe": 40.8,
-      "roa": 4.1,
-      "pe": 89.8,
-      "pb": 91.8,
-      "ev_ebitda": 0.0,
-      "growth": 14.3,
-      "margins": 0.0,
-      "de": 100.0,
-      "momentum": 77.6
+      "roe": 61.2,
+      "roa": 81.6,
+      "pe": 51.0,
+      "pb": 34.7,
+      "ev_ebitda": 46.9,
+      "growth": 30.6,
+      "margins": 46.9,
+      "de": 73.5,
+      "momentum": 89.8
     }
   },
   {
     "ticker": "ONGC.NS",
     "name": "OIL AND NATURAL GAS CORP.",
     "sector": "Energy",
-    "price": 217.96,
-    "score": 73.62,
+    "price": 214.51,
+    "score": 73.28,
     "category": "Non-Banking",
     "metrics": {
       "roe": 12.14,
       "roa": 5.09,
-      "pe": 5.54,
-      "pb": 0.68,
-      "ev_ebitda": 4.27,
+      "pe": 5.45,
+      "pb": 0.67,
+      "ev_ebitda": 4.22,
       "growth": 25.6,
       "margins": 14.63,
       "de": 42.0,
-      "momentum": -5.26
+      "momentum": -6.4
     },
     "rank": 6,
     "percentiles": {
@@ -182,57 +182,57 @@
       "growth": 69.4,
       "margins": 36.7,
       "de": 44.9,
-      "momentum": 30.6
+      "momentum": 26.5
     }
   },
   {
-    "ticker": "TECHM.NS",
-    "name": "TECH MAHINDRA LIMITED",
-    "sector": "Technology",
-    "price": 940.15,
-    "score": 73.22,
-    "category": "Non-Banking",
+    "ticker": "SBIN.NS",
+    "name": "STATE BANK OF INDIA",
+    "sector": "Financial Services",
+    "price": 1074.0,
+    "score": 72.8,
+    "category": "Banking & Finance",
     "metrics": {
-      "roe": 19.19,
-      "roa": 11.42,
-      "pe": 30.22,
-      "pb": 5.61,
-      "ev_ebitda": 16.57,
-      "growth": 15.6,
-      "margins": 16.24,
-      "de": 7.0,
-      "momentum": 20.26
+      "roe": 14.67,
+      "roa": 1.15,
+      "pe": 11.03,
+      "pb": 1.48,
+      "ev_ebitda": 0,
+      "growth": 7.8,
+      "margins": 0.0,
+      "de": 0,
+      "momentum": 14.71
     },
     "rank": 7,
     "percentiles": {
-      "roe": 61.2,
-      "roa": 81.6,
-      "pe": 51.0,
-      "pb": 34.7,
-      "ev_ebitda": 46.9,
-      "growth": 30.6,
-      "margins": 46.9,
-      "de": 73.5,
-      "momentum": 87.8
+      "roe": 40.8,
+      "roa": 4.1,
+      "pe": 89.8,
+      "pb": 91.8,
+      "ev_ebitda": 0.0,
+      "growth": 14.3,
+      "margins": 0.0,
+      "de": 100.0,
+      "momentum": 75.5
     }
   },
   {
     "ticker": "HINDALCO.NS",
     "name": "HINDALCO  INDUSTRIES  LTD",
     "sector": "Basic Materials",
-    "price": 929.5,
-    "score": 72.48,
+    "price": 925.0,
+    "score": 71.97,
     "category": "Non-Banking",
     "metrics": {
       "roe": 13.03,
       "roa": 6.72,
-      "pe": 10.78,
+      "pe": 10.73,
       "pb": 1.29,
-      "ev_ebitda": 6.66,
+      "ev_ebitda": 6.67,
       "growth": 38.8,
       "margins": 14.1,
       "de": 74.0,
-      "momentum": 10.46
+      "momentum": 8.85
     },
     "rank": 8,
     "percentiles": {
@@ -240,63 +240,32 @@
       "roa": 51.0,
       "pe": 91.8,
       "pb": 95.9,
-      "ev_ebitda": 18.4,
+      "ev_ebitda": 20.4,
       "growth": 87.8,
       "margins": 32.7,
       "de": 28.6,
-      "momentum": 67.3
-    }
-  },
-  {
-    "ticker": "KOTAKBANK.NS",
-    "name": "KOTAK MAHINDRA BANK LTD",
-    "sector": "Financial Services",
-    "price": 519.0,
-    "score": 71.15,
-    "category": "Banking & Finance",
-    "metrics": {
-      "roe": 11.83,
-      "roa": 2.11,
-      "pe": 24.05,
-      "pb": 2.65,
-      "ev_ebitda": 0,
-      "growth": 20.7,
-      "margins": 0.0,
-      "de": 0,
-      "momentum": 19.68
-    },
-    "rank": 9,
-    "percentiles": {
-      "roe": 22.4,
-      "roa": 12.2,
-      "pe": 57.1,
-      "pb": 71.4,
-      "ev_ebitda": 0.0,
-      "growth": 55.1,
-      "margins": 0.0,
-      "de": 100.0,
-      "momentum": 83.7
+      "momentum": 63.3
     }
   },
   {
     "ticker": "EICHERMOT.NS",
     "name": "EICHER MOTORS LTD",
     "sector": "Consumer Cyclical",
-    "price": 8451.5,
-    "score": 71.08,
+    "price": 8430.0,
+    "score": 71.29,
     "category": "Non-Banking",
     "metrics": {
       "roe": 24.89,
       "roa": 10.52,
-      "pe": 38.26,
-      "pb": 8.94,
-      "ev_ebitda": 36.76,
+      "pe": 38.77,
+      "pb": 8.92,
+      "ev_ebitda": 36.63,
       "growth": 20.3,
       "margins": 23.26,
       "de": 2.0,
-      "momentum": 17.94
+      "momentum": 18.58
     },
-    "rank": 10,
+    "rank": 9,
     "percentiles": {
       "roe": 75.5,
       "roa": 73.5,
@@ -310,64 +279,64 @@
     }
   },
   {
-    "ticker": "SHRIRAMFIN.NS",
-    "name": "SHRIRAM FINANCE LIMITED",
-    "sector": "Financial Services",
-    "price": 894.3,
-    "score": 70.06,
-    "category": "Banking & Finance",
-    "metrics": {
-      "roe": 14.75,
-      "roa": 3.88,
-      "pe": 14.92,
-      "pb": 1.89,
-      "ev_ebitda": 0,
-      "growth": 37.9,
-      "margins": 0.0,
-      "de": 146.0,
-      "momentum": 5.85
-    },
-    "rank": 11,
-    "percentiles": {
-      "roe": 42.9,
-      "roa": 24.5,
-      "pe": 85.7,
-      "pb": 85.7,
-      "ev_ebitda": 0.0,
-      "growth": 85.7,
-      "margins": 0.0,
-      "de": 12.2,
-      "momentum": 57.1
-    }
-  },
-  {
     "ticker": "BAJAJ-AUTO.NS",
     "name": "BAJAJ AUTO LIMITED",
     "sector": "Consumer Cyclical",
-    "price": 10574.0,
-    "score": 69.97,
+    "price": 10480.0,
+    "score": 71.12,
     "category": "Non-Banking",
     "metrics": {
       "roe": 35.56,
       "roa": 14.62,
-      "pe": 22.83,
-      "pb": 7.97,
-      "ev_ebitda": 17.11,
+      "pe": 22.35,
+      "pb": 7.9,
+      "ev_ebitda": 16.69,
       "growth": 57.4,
       "margins": 22.43,
       "de": 70.0,
-      "momentum": 18.04
+      "momentum": 21.0
     },
-    "rank": 12,
+    "rank": 10,
     "percentiles": {
       "roe": 89.8,
       "roa": 87.8,
       "pe": 59.2,
-      "pb": 26.5,
+      "pb": 28.6,
       "ev_ebitda": 49.0,
       "growth": 91.8,
       "margins": 69.4,
       "de": 32.7,
+      "momentum": 87.8
+    }
+  },
+  {
+    "ticker": "KOTAKBANK.NS",
+    "name": "KOTAK MAHINDRA BANK LTD",
+    "sector": "Financial Services",
+    "price": 517.0,
+    "score": 70.62,
+    "category": "Banking & Finance",
+    "metrics": {
+      "roe": 11.83,
+      "roa": 2.11,
+      "pe": 23.96,
+      "pb": 2.64,
+      "ev_ebitda": 0,
+      "growth": 20.7,
+      "margins": 0.0,
+      "de": 0,
+      "momentum": 18.76
+    },
+    "rank": 11,
+    "percentiles": {
+      "roe": 22.4,
+      "roa": 12.2,
+      "pe": 57.1,
+      "pb": 71.4,
+      "ev_ebitda": 0.0,
+      "growth": 55.1,
+      "margins": 0.0,
+      "de": 100.0,
       "momentum": 81.6
     }
   },
@@ -375,21 +344,21 @@
     "ticker": "BEL.NS",
     "name": "BHARAT ELECTRONICS LTD",
     "sector": "Industrials",
-    "price": 426.4,
-    "score": 68.86,
+    "price": 423.2,
+    "score": 69.31,
     "category": "Non-Banking",
     "metrics": {
       "roe": 26.75,
       "roa": 11.23,
-      "pe": 48.73,
-      "pb": 11.85,
-      "ev_ebitda": 35.44,
+      "pe": 48.37,
+      "pb": 11.76,
+      "ev_ebitda": 35.12,
       "growth": 26.5,
       "margins": 28.21,
       "de": 0.0,
-      "momentum": 9.38
+      "momentum": 10.71
     },
-    "rank": 13,
+    "rank": 12,
     "percentiles": {
       "roe": 77.6,
       "roa": 77.6,
@@ -399,28 +368,28 @@
       "growth": 79.6,
       "margins": 85.7,
       "de": 100.0,
-      "momentum": 63.3
+      "momentum": 69.4
     }
   },
   {
     "ticker": "TCS.NS",
     "name": "TATA CONSULTANCY SERV LT",
     "sector": "Technology",
-    "price": 2588.5,
-    "score": 68.84,
+    "price": 2562.1,
+    "score": 69.29,
     "category": "Non-Banking",
     "metrics": {
       "roe": 45.57,
       "roa": 23.79,
-      "pe": 18.04,
-      "pb": 7.87,
-      "ev_ebitda": 12.54,
+      "pe": 17.96,
+      "pb": 7.79,
+      "ev_ebitda": 12.2,
       "growth": 11.2,
       "margins": 25.72,
       "de": 10.0,
-      "momentum": -18.43
+      "momentum": -18.27
     },
-    "rank": 14,
+    "rank": 13,
     "percentiles": {
       "roe": 93.9,
       "roa": 95.9,
@@ -430,28 +399,90 @@
       "growth": 20.4,
       "margins": 79.6,
       "de": 65.3,
-      "momentum": 12.2
+      "momentum": 14.3
+    }
+  },
+  {
+    "ticker": "SHRIRAMFIN.NS",
+    "name": "SHRIRAM FINANCE LIMITED",
+    "sector": "Financial Services",
+    "price": 887.9,
+    "score": 68.91,
+    "category": "Banking & Finance",
+    "metrics": {
+      "roe": 14.75,
+      "roa": 3.88,
+      "pe": 14.8,
+      "pb": 1.87,
+      "ev_ebitda": 0,
+      "growth": 37.9,
+      "margins": 0.0,
+      "de": 146.0,
+      "momentum": 3.8
+    },
+    "rank": 14,
+    "percentiles": {
+      "roe": 42.9,
+      "roa": 24.5,
+      "pe": 85.7,
+      "pb": 85.7,
+      "ev_ebitda": 0.0,
+      "growth": 85.7,
+      "margins": 0.0,
+      "de": 12.2,
+      "momentum": 51.0
+    }
+  },
+  {
+    "ticker": "ITC.NS",
+    "name": "ITC LTD",
+    "sector": "Consumer Defensive",
+    "price": 298.7,
+    "score": 67.37,
+    "category": "Non-Banking",
+    "metrics": {
+      "roe": 26.79,
+      "roa": 15.26,
+      "pe": 19.99,
+      "pb": 5.25,
+      "ev_ebitda": 14.47,
+      "growth": 3.9,
+      "margins": 31.71,
+      "de": 1.0,
+      "momentum": -25.19
+    },
+    "rank": 15,
+    "percentiles": {
+      "roe": 79.6,
+      "roa": 89.8,
+      "pe": 69.4,
+      "pb": 42.9,
+      "ev_ebitda": 44.9,
+      "growth": 10.2,
+      "margins": 87.8,
+      "de": 83.7,
+      "momentum": 4.1
     }
   },
   {
     "ticker": "ADANIPORTS.NS",
     "name": "ADANI PORT & SEZ LTD",
     "sector": "Industrials",
-    "price": 1829.6,
-    "score": 67.41,
+    "price": 1837.2,
+    "score": 67.23,
     "category": "Non-Banking",
     "metrics": {
       "roe": 15.63,
       "roa": 6.81,
-      "pe": 30.94,
-      "pb": 4.12,
+      "pe": 30.66,
+      "pb": 4.14,
       "ev_ebitda": 19.52,
       "growth": 23.7,
       "margins": 58.08,
       "de": 63.0,
-      "momentum": 24.25
+      "momentum": 23.66
     },
-    "rank": 15,
+    "rank": 16,
     "percentiles": {
       "roe": 46.9,
       "roa": 53.1,
@@ -465,33 +496,33 @@
     }
   },
   {
-    "ticker": "ITC.NS",
-    "name": "ITC LTD",
-    "sector": "Consumer Defensive",
-    "price": 299.15,
-    "score": 67.35,
+    "ticker": "WIPRO.NS",
+    "name": "WIPRO LTD",
+    "sector": "Technology",
+    "price": 188.67,
+    "score": 66.84,
     "category": "Non-Banking",
     "metrics": {
-      "roe": 26.79,
-      "roa": 15.26,
-      "pe": 20.02,
-      "pb": 5.26,
-      "ev_ebitda": 14.49,
-      "growth": 3.9,
-      "margins": 31.71,
-      "de": 1.0,
-      "momentum": -25.17
+      "roe": 15.94,
+      "roa": 7.26,
+      "pe": 14.82,
+      "pb": 2.35,
+      "ev_ebitda": 9.23,
+      "growth": 9.1,
+      "margins": 18.47,
+      "de": 28.0,
+      "momentum": -25.64
     },
-    "rank": 16,
+    "rank": 17,
     "percentiles": {
-      "roe": 79.6,
-      "roa": 89.8,
-      "pe": 69.4,
-      "pb": 42.9,
-      "ev_ebitda": 44.9,
-      "growth": 10.2,
-      "margins": 87.8,
-      "de": 83.7,
+      "roe": 51.0,
+      "roa": 59.2,
+      "pe": 83.7,
+      "pb": 73.5,
+      "ev_ebitda": 26.5,
+      "growth": 16.3,
+      "margins": 55.1,
+      "de": 53.1,
       "momentum": 2.0
     }
   },
@@ -499,81 +530,50 @@
     "ticker": "BAJFINANCE.NS",
     "name": "BAJAJ FINANCE LIMITED",
     "sector": "Financial Services",
-    "price": 1084.2,
-    "score": 66.74,
+    "price": 1079.2,
+    "score": 66.15,
     "category": "Banking & Finance",
     "metrics": {
       "roe": 19.03,
       "roa": 3.84,
-      "pe": 31.17,
-      "pb": 5.48,
+      "pe": 31.03,
+      "pb": 5.45,
       "ev_ebitda": 0,
       "growth": 26.7,
       "margins": 0.0,
       "de": 342.0,
-      "momentum": 10.53
+      "momentum": 9.51
     },
-    "rank": 17,
+    "rank": 18,
     "percentiles": {
       "roe": 59.2,
       "roa": 22.4,
       "pe": 46.9,
-      "pb": 36.7,
+      "pb": 38.8,
       "ev_ebitda": 0.0,
       "growth": 81.6,
       "margins": 0.0,
       "de": 4.1,
-      "momentum": 69.4
-    }
-  },
-  {
-    "ticker": "WIPRO.NS",
-    "name": "WIPRO LTD",
-    "sector": "Technology",
-    "price": 192.04,
-    "score": 66.22,
-    "category": "Non-Banking",
-    "metrics": {
-      "roe": 15.94,
-      "roa": 7.26,
-      "pe": 15.09,
-      "pb": 2.39,
-      "ev_ebitda": 9.53,
-      "growth": 9.1,
-      "margins": 18.47,
-      "de": 28.0,
-      "momentum": -24.31
-    },
-    "rank": 18,
-    "percentiles": {
-      "roe": 51.0,
-      "roa": 59.2,
-      "pe": 81.6,
-      "pb": 73.5,
-      "ev_ebitda": 26.5,
-      "growth": 16.3,
-      "margins": 55.1,
-      "de": 53.1,
-      "momentum": 4.1
+      "momentum": 65.3
     }
   },
   {
     "ticker": "NESTLEIND.NS",
     "name": "NESTLE INDIA LIMITED",
     "sector": "Consumer Defensive",
-    "price": 1296.6,
-    "score": 65.68,
+    "price": 1315.0,
+    "score": 65.79,
     "category": "Non-Banking",
     "metrics": {
       "roe": 79.86,
       "roa": 25.43,
-      "pe": 61.3,
-      "pb": 43.24,
-      "ev_ebitda": 41.29,
+      "pe": 62.17,
+      "pb": 43.86,
+      "ev_ebitda": 42.14,
       "growth": 20.3,
       "margins": 23.42,
       "de": 8.0,
-      "momentum": 3.76
+      "momentum": 4.39
     },
     "rank": 19,
     "percentiles": {
@@ -585,33 +585,33 @@
       "growth": 49.0,
       "margins": 73.5,
       "de": 71.4,
-      "momentum": 55.1
+      "momentum": 53.1
     }
   },
   {
     "ticker": "SUNPHARMA.NS",
     "name": "SUN PHARMACEUTICAL IND L",
     "sector": "Healthcare",
-    "price": 2033.1,
-    "score": 64.84,
+    "price": 2084.3,
+    "score": 65.34,
     "category": "Non-Banking",
     "metrics": {
       "roe": 13.1,
       "roa": 8.2,
-      "pe": 44.49,
-      "pb": 5.46,
-      "ev_ebitda": 26.85,
+      "pe": 45.61,
+      "pb": 5.59,
+      "ev_ebitda": 27.44,
       "growth": 11.9,
       "margins": 27.75,
       "de": 4.0,
-      "momentum": 11.77
+      "momentum": 13.93
     },
     "rank": 20,
     "percentiles": {
       "roe": 32.7,
       "roa": 65.3,
       "pe": 26.5,
-      "pb": 38.8,
+      "pb": 36.7,
       "ev_ebitda": 65.3,
       "growth": 24.5,
       "margins": 83.7,
@@ -623,19 +623,19 @@
     "ticker": "HINDUNILVR.NS",
     "name": "HINDUSTAN UNILEVER LTD.",
     "sector": "Consumer Defensive",
-    "price": 2182.0,
-    "score": 64.77,
+    "price": 2175.0,
+    "score": 64.79,
     "category": "Non-Banking",
     "metrics": {
       "roe": 21.56,
       "roa": 10.78,
-      "pe": 48.45,
-      "pb": 10.5,
-      "ev_ebitda": 33.45,
+      "pe": 48.29,
+      "pb": 10.47,
+      "ev_ebitda": 33.37,
       "growth": 12.2,
       "margins": 22.07,
       "de": 3.0,
-      "momentum": -4.22
+      "momentum": -4.2
     },
     "rank": 21,
     "percentiles": {
@@ -654,26 +654,26 @@
     "ticker": "BHARTIARTL.NS",
     "name": "BHARTI AIRTEL LIMITED",
     "sector": "Communication Services",
-    "price": 2010.7,
-    "score": 64.65,
+    "price": 2020.8,
+    "score": 64.64,
     "category": "Non-Banking",
     "metrics": {
       "roe": 21.39,
       "roa": 8.57,
-      "pe": 40.06,
-      "pb": 7.93,
+      "pe": 40.26,
+      "pb": 7.97,
       "ev_ebitda": 12.1,
       "growth": 16.7,
       "margins": 52.5,
       "de": 100.0,
-      "momentum": -4.08
+      "momentum": -4.12
     },
     "rank": 22,
     "percentiles": {
       "roe": 65.3,
       "roa": 67.3,
       "pe": 38.8,
-      "pb": 28.6,
+      "pb": 26.5,
       "ev_ebitda": 36.7,
       "growth": 36.7,
       "margins": 93.9,
@@ -685,19 +685,19 @@
     "ticker": "NTPC.NS",
     "name": "NTPC LTD",
     "sector": "Utilities",
-    "price": 317.8,
-    "score": 63.22,
+    "price": 318.6,
+    "score": 63.21,
     "category": "Non-Banking",
     "metrics": {
       "roe": 14.46,
       "roa": 5.02,
-      "pe": 10.66,
-      "pb": 1.44,
-      "ev_ebitda": 9.07,
+      "pe": 10.69,
+      "pb": 1.45,
+      "ev_ebitda": 9.06,
       "growth": 21.2,
       "margins": 32.41,
       "de": 126.0,
-      "momentum": -0.62
+      "momentum": -0.7
     },
     "rank": 23,
     "percentiles": {
@@ -716,19 +716,19 @@
     "ticker": "APOLLOHOSP.NS",
     "name": "APOLLO HOSPITALS ENTER. L",
     "sector": "Healthcare",
-    "price": 9579.0,
+    "price": 9566.0,
     "score": 62.54,
     "category": "Non-Banking",
     "metrics": {
       "roe": 22.53,
       "roa": 9.12,
-      "pe": 61.25,
-      "pb": 12.99,
-      "ev_ebitda": 36.47,
+      "pe": 61.17,
+      "pb": 12.97,
+      "ev_ebitda": 36.43,
       "growth": 20.8,
       "margins": 14.18,
       "de": 73.0,
-      "momentum": 33.87
+      "momentum": 38.36
     },
     "rank": 24,
     "percentiles": {
@@ -747,50 +747,50 @@
     "ticker": "POWERGRID.NS",
     "name": "POWER GRID CORP. LTD.",
     "sector": "Utilities",
-    "price": 263.5,
-    "score": 62.03,
+    "price": 264.15,
+    "score": 61.36,
     "category": "Non-Banking",
     "metrics": {
       "roe": 15.75,
       "roa": 5.89,
-      "pe": 15.13,
-      "pb": 2.29,
-      "ev_ebitda": 9.77,
+      "pe": 15.16,
+      "pb": 2.3,
+      "ev_ebitda": 9.79,
       "growth": 3.0,
       "margins": 85.06,
       "de": 146.0,
-      "momentum": 3.03
+      "momentum": 0.92
     },
     "rank": 25,
     "percentiles": {
       "roe": 49.0,
       "roa": 46.9,
-      "pe": 79.6,
+      "pe": 77.6,
       "pb": 75.5,
       "ev_ebitda": 28.6,
       "growth": 8.2,
       "margins": 98.0,
       "de": 12.2,
-      "momentum": 53.1
+      "momentum": 46.9
     }
   },
   {
     "ticker": "M&M.NS",
     "name": "MAHINDRA & MAHINDRA LTD",
     "sector": "Consumer Cyclical",
-    "price": 3506.4,
-    "score": 60.72,
+    "price": 3489.2,
+    "score": 60.89,
     "category": "Non-Banking",
     "metrics": {
       "roe": 20.07,
       "roa": 7.38,
-      "pe": 20.31,
-      "pb": 4.0,
-      "ev_ebitda": 11.89,
+      "pe": 20.21,
+      "pb": 3.98,
+      "ev_ebitda": 11.8,
       "growth": 25.6,
       "margins": 18.53,
       "de": 133.0,
-      "momentum": -2.65
+      "momentum": -2.48
     },
     "rank": 26,
     "percentiles": {
@@ -802,26 +802,26 @@
       "growth": 69.4,
       "margins": 57.1,
       "de": 16.3,
-      "momentum": 38.8
+      "momentum": 40.8
     }
   },
   {
     "ticker": "ASIANPAINT.NS",
     "name": "ASIAN PAINTS LIMITED",
     "sector": "Basic Materials",
-    "price": 2618.1,
-    "score": 60.3,
+    "price": 2583.3,
+    "score": 60.22,
     "category": "Non-Banking",
     "metrics": {
       "roe": 23.02,
       "roa": 11.23,
-      "pe": 51.88,
-      "pb": 11.54,
-      "ev_ebitda": 36.16,
+      "pe": 51.2,
+      "pb": 11.39,
+      "ev_ebitda": 35.77,
       "growth": 16.9,
       "margins": 17.85,
       "de": 21.0,
-      "momentum": -5.81
+      "momentum": -6.26
     },
     "rank": 27,
     "percentiles": {
@@ -837,24 +837,55 @@
     }
   },
   {
+    "ticker": "BPCL.NS",
+    "name": "BHARAT PETROLEUM CORP  LT",
+    "sector": "Energy",
+    "price": 297.05,
+    "score": 60.07,
+    "category": "Non-Banking",
+    "metrics": {
+      "roe": 16.17,
+      "roa": 5.28,
+      "pe": 8.03,
+      "pb": 1.25,
+      "ev_ebitda": 6.62,
+      "growth": 42.1,
+      "margins": 5.06,
+      "de": 62.0,
+      "momentum": -18.28
+    },
+    "rank": 28,
+    "percentiles": {
+      "roe": 53.1,
+      "roa": 40.8,
+      "pe": 95.9,
+      "pb": 98.0,
+      "ev_ebitda": 18.4,
+      "growth": 89.8,
+      "margins": 18.4,
+      "de": 38.8,
+      "momentum": 12.2
+    }
+  },
+  {
     "ticker": "TATASTEEL.NS",
     "name": "TATA STEEL LIMITED",
     "sector": "Basic Materials",
-    "price": 162.7,
-    "score": 60.01,
+    "price": 162.26,
+    "score": 59.54,
     "category": "Non-Banking",
     "metrics": {
       "roe": 11.69,
       "roa": 4.95,
-      "pe": 17.16,
-      "pb": 1.96,
-      "ev_ebitda": 8.12,
+      "pe": 17.12,
+      "pb": 1.95,
+      "ev_ebitda": 8.19,
       "growth": 11.5,
       "margins": 14.69,
       "de": 97.0,
-      "momentum": -5.2
+      "momentum": -6.07
     },
-    "rank": 28,
+    "rank": 29,
     "percentiles": {
       "roe": 20.4,
       "roa": 34.7,
@@ -864,88 +895,57 @@
       "growth": 22.4,
       "margins": 38.8,
       "de": 26.5,
-      "momentum": 32.7
-    }
-  },
-  {
-    "ticker": "BPCL.NS",
-    "name": "BHARAT PETROLEUM CORP  LT",
-    "sector": "Energy",
-    "price": 297.3,
-    "score": 59.8,
-    "category": "Non-Banking",
-    "metrics": {
-      "roe": 16.17,
-      "roa": 5.28,
-      "pe": 8.03,
-      "pb": 1.25,
-      "ev_ebitda": 6.68,
-      "growth": 42.1,
-      "margins": 5.06,
-      "de": 62.0,
-      "momentum": -18.35
-    },
-    "rank": 29,
-    "percentiles": {
-      "roe": 53.1,
-      "roa": 40.8,
-      "pe": 95.9,
-      "pb": 98.0,
-      "ev_ebitda": 20.4,
-      "growth": 89.8,
-      "margins": 18.4,
-      "de": 38.8,
-      "momentum": 14.3
+      "momentum": 30.6
     }
   },
   {
     "ticker": "ULTRACEMCO.NS",
     "name": "ULTRATECH CEMENT LIMITED",
     "sector": "Basic Materials",
-    "price": 12151.0,
-    "score": 58.95,
+    "price": 11990.0,
+    "score": 58.72,
     "category": "Non-Banking",
     "metrics": {
       "roe": 11.5,
       "roa": 5.95,
-      "pe": 41.09,
-      "pb": 4.86,
-      "ev_ebitda": 21.44,
+      "pe": 40.55,
+      "pb": 4.79,
+      "ev_ebitda": 21.24,
       "growth": 18.8,
       "margins": 18.82,
       "de": 38.0,
-      "momentum": 6.0
+      "momentum": 4.97
     },
     "rank": 30,
     "percentiles": {
       "roe": 18.4,
       "roa": 49.0,
-      "pe": 34.7,
+      "pe": 36.7,
       "pb": 49.0,
       "ev_ebitda": 57.1,
       "growth": 46.9,
       "margins": 61.2,
       "de": 46.9,
-      "momentum": 59.2
+      "momentum": 57.1
     }
   },
   {
     "ticker": "BAJAJFINSV.NS",
     "name": "BAJAJ FINSERV LTD.",
     "sector": "Financial Services",
-    "price": 1887.9,
-    "score": 57.95,
+    "price": 1872.4,
+    "score": 58.64,
     "category": "Banking & Finance",
     "metrics": {
       "roe": 15.22,
       "roa": 4.92,
-      "pe": 29.65,
-      "pb": 3.6,
-      "ev_ebitda": 12.55,
+      "pe": 29.41,
+      "pb": 3.57,
+      "ev_ebitda": 12.48,
       "growth": 17.2,
       "margins": 38.17,
       "de": 282.0,
-      "momentum": -7.09
+      "momentum": -6.02
     },
     "rank": 31,
     "percentiles": {
@@ -957,28 +957,59 @@
       "growth": 42.9,
       "margins": 91.8,
       "de": 6.1,
-      "momentum": 26.5
+      "momentum": 32.7
+    }
+  },
+  {
+    "ticker": "MAXHEALTH.NS",
+    "name": "MAX HEALTHCARE INS LTD",
+    "sector": "Healthcare",
+    "price": 1106.5,
+    "score": 57.17,
+    "category": "Non-Banking",
+    "metrics": {
+      "roe": 12.79,
+      "roa": 6.98,
+      "pe": 78.31,
+      "pb": 9.51,
+      "ev_ebitda": 46.52,
+      "growth": 20.3,
+      "margins": 26.14,
+      "de": 33.0,
+      "momentum": 6.33
+    },
+    "rank": 32,
+    "percentiles": {
+      "roe": 26.5,
+      "roa": 55.1,
+      "pe": 4.1,
+      "pb": 20.4,
+      "ev_ebitda": 87.8,
+      "growth": 49.0,
+      "margins": 81.6,
+      "de": 49.0,
+      "momentum": 59.2
     }
   },
   {
     "ticker": "HCLTECH.NS",
     "name": "HCL TECHNOLOGIES LTD",
     "sector": "Technology",
-    "price": 1474.1,
-    "score": 56.96,
+    "price": 1462.0,
+    "score": 57.05,
     "category": "Non-Banking",
     "metrics": {
       "roe": 24.65,
       "roa": 13.13,
-      "pe": 21.81,
-      "pb": 5.33,
-      "ev_ebitda": 1477.17,
+      "pe": 21.63,
+      "pb": 5.28,
+      "ev_ebitda": 1412.6,
       "growth": 2.2,
       "margins": 18.86,
       "de": 8.0,
-      "momentum": -7.91
+      "momentum": -7.63
     },
-    "rank": 32,
+    "rank": 33,
     "percentiles": {
       "roe": 73.5,
       "roa": 83.7,
@@ -992,53 +1023,22 @@
     }
   },
   {
-    "ticker": "MAXHEALTH.NS",
-    "name": "MAX HEALTHCARE INS LTD",
-    "sector": "Healthcare",
-    "price": 1117.3,
-    "score": 55.9,
-    "category": "Non-Banking",
-    "metrics": {
-      "roe": 12.79,
-      "roa": 6.98,
-      "pe": 79.07,
-      "pb": 9.6,
-      "ev_ebitda": 46.1,
-      "growth": 20.3,
-      "margins": 26.14,
-      "de": 33.0,
-      "momentum": 1.99
-    },
-    "rank": 33,
-    "percentiles": {
-      "roe": 26.5,
-      "roa": 55.1,
-      "pe": 4.1,
-      "pb": 20.4,
-      "ev_ebitda": 87.8,
-      "growth": 49.0,
-      "margins": 81.6,
-      "de": 49.0,
-      "momentum": 49.0
-    }
-  },
-  {
     "ticker": "CIPLA.NS",
     "name": "CIPLA LTD",
     "sector": "Healthcare",
-    "price": 1521.6,
-    "score": 55.32,
+    "price": 1508.4,
+    "score": 55.74,
     "category": "Non-Banking",
     "metrics": {
       "roe": 8.33,
       "roa": 5.46,
-      "pe": 42.46,
-      "pb": 3.47,
-      "ev_ebitda": 24.55,
+      "pe": 42.09,
+      "pb": 3.44,
+      "ev_ebitda": 24.3,
       "growth": -1.1,
       "margins": 16.83,
       "de": 2.0,
-      "momentum": 0.59
+      "momentum": 1.74
     },
     "rank": 34,
     "percentiles": {
@@ -1050,32 +1050,32 @@
       "growth": 2.0,
       "margins": 49.0,
       "de": 81.6,
-      "momentum": 44.9
+      "momentum": 49.0
     }
   },
   {
     "ticker": "INFY.NS",
     "name": "INFOSYS LIMITED",
     "sector": "Technology",
-    "price": 1129.5,
-    "score": 54.33,
+    "price": 1127.8,
+    "score": 54.34,
     "category": "Non-Banking",
     "metrics": {
       "roe": 29.95,
       "roa": 16.15,
-      "pe": 15.04,
+      "pe": 15.02,
       "pb": 4.69,
-      "ev_ebitda": 962.02,
+      "ev_ebitda": 932.01,
       "growth": 1.4,
       "margins": 24.05,
       "de": 9.0,
-      "momentum": -25.34
+      "momentum": -27.33
     },
     "rank": 35,
     "percentiles": {
       "roe": 85.7,
       "roa": 91.8,
-      "pe": 83.7,
+      "pe": 81.6,
       "pb": 51.0,
       "ev_ebitda": 95.9,
       "growth": 4.1,
@@ -1088,25 +1088,25 @@
     "ticker": "DRREDDY.NS",
     "name": "DR. REDDY S LABORATORIES",
     "sector": "Healthcare",
-    "price": 1369.9,
-    "score": 53.81,
+    "price": 1371.0,
+    "score": 54.26,
     "category": "Non-Banking",
     "metrics": {
       "roe": 7.34,
       "roa": 3.37,
-      "pe": 40.78,
+      "pe": 40.82,
       "pb": 2.96,
-      "ev_ebitda": 23.13,
+      "ev_ebitda": 22.92,
       "growth": -1.5,
       "margins": 15.1,
       "de": 19.0,
-      "momentum": 7.49
+      "momentum": 8.76
     },
     "rank": 36,
     "percentiles": {
       "roe": 6.1,
       "roa": 18.4,
-      "pe": 36.7,
+      "pe": 34.7,
       "pb": 67.3,
       "ev_ebitda": 59.2,
       "growth": 0.0,
@@ -1119,19 +1119,19 @@
     "ticker": "RELIANCE.NS",
     "name": "RELIANCE INDUSTRIES LTD",
     "sector": "Energy",
-    "price": 1260.2,
-    "score": 53.49,
+    "price": 1240.0,
+    "score": 53.52,
     "category": "Non-Banking",
     "metrics": {
       "roe": 8.76,
       "roa": 3.9,
-      "pe": 20.77,
-      "pb": 1.81,
-      "ev_ebitda": 11.5,
+      "pe": 20.44,
+      "pb": 1.78,
+      "ev_ebitda": 11.28,
       "growth": 29.8,
       "margins": 15.59,
       "de": 44.0,
-      "momentum": -16.77
+      "momentum": -17.7
     },
     "rank": 37,
     "percentiles": {
@@ -1150,19 +1150,19 @@
     "ticker": "BRITANNIA.NS",
     "name": "BRITANNIA INDUSTRIES LTD",
     "sector": "Consumer Defensive",
-    "price": 4882.5,
-    "score": 53.19,
+    "price": 4935.0,
+    "score": 52.88,
     "category": "Non-Banking",
     "metrics": {
       "roe": 66.66,
       "roa": 20.91,
-      "pe": 44.04,
-      "pb": 27.68,
-      "ev_ebitda": 31.99,
+      "pe": 44.51,
+      "pb": 27.98,
+      "ev_ebitda": 32.48,
       "growth": 15.6,
       "margins": 18.23,
       "de": 61.0,
-      "momentum": -19.25
+      "momentum": -20.3
     },
     "rank": 38,
     "percentiles": {
@@ -1174,26 +1174,26 @@
       "growth": 30.6,
       "margins": 53.1,
       "de": 40.8,
-      "momentum": 10.2
+      "momentum": 8.2
     }
   },
   {
     "ticker": "HDFCBANK.NS",
     "name": "HDFC BANK LTD",
     "sector": "Financial Services",
-    "price": 872.7,
-    "score": 52.29,
+    "price": 879.0,
+    "score": 52.73,
     "category": "Banking & Finance",
     "metrics": {
       "roe": 11.0,
       "roa": 1.66,
-      "pe": 19.09,
-      "pb": 2.21,
+      "pe": 19.21,
+      "pb": 2.23,
       "ev_ebitda": 0,
       "growth": 80.8,
       "margins": 0.0,
       "de": 0,
-      "momentum": -12.0
+      "momentum": -11.16
     },
     "rank": 39,
     "percentiles": {
@@ -1205,28 +1205,59 @@
       "growth": 98.0,
       "margins": 0.0,
       "de": 100.0,
-      "momentum": 22.4
+      "momentum": 20.4
+    }
+  },
+  {
+    "ticker": "LT.NS",
+    "name": "LARSEN & TOUBRO LTD.",
+    "sector": "Industrials",
+    "price": 4290.0,
+    "score": 52.53,
+    "category": "Non-Banking",
+    "metrics": {
+      "roe": 17.88,
+      "roa": 4.62,
+      "pe": 33.05,
+      "pb": 5.22,
+      "ev_ebitda": 18.3,
+      "growth": 16.9,
+      "margins": 11.57,
+      "de": 105.0,
+      "momentum": 4.89
+    },
+    "rank": 40,
+    "percentiles": {
+      "roe": 57.1,
+      "roa": 30.6,
+      "pe": 42.9,
+      "pb": 44.9,
+      "ev_ebitda": 51.0,
+      "growth": 38.8,
+      "margins": 26.5,
+      "de": 22.4,
+      "momentum": 55.1
     }
   },
   {
     "ticker": "GRASIM.NS",
     "name": "GRASIM INDUSTRIES LTD",
     "sector": "Basic Materials",
-    "price": 3154.3,
-    "score": 52.1,
+    "price": 3137.1,
+    "score": 52.26,
     "category": "Non-Banking",
     "metrics": {
       "roe": 6.38,
       "roa": 3.56,
-      "pe": 43.66,
-      "pb": 2.0,
-      "ev_ebitda": 12.87,
+      "pe": 43.42,
+      "pb": 1.99,
+      "ev_ebitda": 12.86,
       "growth": 25.6,
       "margins": 20.51,
       "de": 144.0,
-      "momentum": 11.57
+      "momentum": 12.05
     },
-    "rank": 40,
+    "rank": 41,
     "percentiles": {
       "roe": 2.0,
       "roa": 20.4,
@@ -1240,53 +1271,22 @@
     }
   },
   {
-    "ticker": "LT.NS",
-    "name": "LARSEN & TOUBRO LTD.",
-    "sector": "Industrials",
-    "price": 4308.0,
-    "score": 51.95,
-    "category": "Non-Banking",
-    "metrics": {
-      "roe": 17.88,
-      "roa": 4.62,
-      "pe": 33.18,
-      "pb": 5.24,
-      "ev_ebitda": 18.19,
-      "growth": 16.9,
-      "margins": 11.57,
-      "de": 105.0,
-      "momentum": 2.75
-    },
-    "rank": 41,
-    "percentiles": {
-      "roe": 57.1,
-      "roa": 30.6,
-      "pe": 42.9,
-      "pb": 44.9,
-      "ev_ebitda": 51.0,
-      "growth": 38.8,
-      "margins": 26.5,
-      "de": 22.4,
-      "momentum": 51.0
-    }
-  },
-  {
     "ticker": "TRENT.NS",
     "name": "TRENT LTD",
     "sector": "Consumer Cyclical",
-    "price": 3122.4,
-    "score": 51.16,
+    "price": 3155.3,
+    "score": 51.21,
     "category": "Non-Banking",
     "metrics": {
       "roe": 27.06,
       "roa": 14.19,
-      "pe": 87.83,
-      "pb": 21.42,
-      "ev_ebitda": 52.11,
+      "pe": 88.76,
+      "pb": 21.65,
+      "ev_ebitda": 51.32,
       "growth": 21.9,
       "margins": 15.03,
       "de": 29.0,
-      "momentum": -22.99
+      "momentum": -20.79
     },
     "rank": 42,
     "percentiles": {
@@ -1305,19 +1305,19 @@
     "ticker": "MARUTI.NS",
     "name": "MARUTI SUZUKI INDIA LTD.",
     "sector": "Consumer Cyclical",
-    "price": 13650.0,
-    "score": 49.97,
+    "price": 13600.0,
+    "score": 49.93,
     "category": "Non-Banking",
     "metrics": {
       "roe": 12.89,
       "roa": 5.87,
-      "pe": 31.91,
-      "pb": 3.94,
-      "ev_ebitda": 20.28,
+      "pe": 31.79,
+      "pb": 3.92,
+      "ev_ebitda": 20.2,
       "growth": 26.0,
       "margins": 10.03,
       "de": 0.0,
-      "momentum": -16.5
+      "momentum": -16.74
     },
     "rank": 43,
     "percentiles": {
@@ -1336,19 +1336,19 @@
     "ticker": "TATACONSUM.NS",
     "name": "TATA CONSUMER PRODUCT LTD",
     "sector": "Consumer Defensive",
-    "price": 1147.8,
-    "score": 47.07,
+    "price": 1152.9,
+    "score": 46.81,
     "category": "Non-Banking",
     "metrics": {
       "roe": 7.59,
       "roa": 4.46,
-      "pe": 66.85,
-      "pb": 5.13,
-      "ev_ebitda": 39.64,
+      "pe": 67.15,
+      "pb": 5.15,
+      "ev_ebitda": 39.93,
       "growth": 14.0,
       "margins": 13.3,
       "de": 11.0,
-      "momentum": -2.22
+      "momentum": -3.0
     },
     "rank": 44,
     "percentiles": {
@@ -1360,26 +1360,26 @@
       "growth": 28.6,
       "margins": 28.6,
       "de": 63.3,
-      "momentum": 40.8
+      "momentum": 38.8
     }
   },
   {
     "ticker": "TITAN.NS",
     "name": "TITAN COMPANY LIMITED",
     "sector": "Consumer Cyclical",
-    "price": 4782.0,
-    "score": 43.16,
+    "price": 4734.0,
+    "score": 43.51,
     "category": "Non-Banking",
     "metrics": {
       "roe": 45.27,
       "roa": 9.66,
-      "pe": 60.36,
-      "pb": 23.24,
-      "ev_ebitda": 45.94,
+      "pe": 59.75,
+      "pb": 23.01,
+      "ev_ebitda": 45.5,
       "growth": 10.1,
       "margins": 10.66,
       "de": 219.0,
-      "momentum": 21.37
+      "momentum": 22.43
     },
     "rank": 45,
     "percentiles": {
@@ -1398,19 +1398,19 @@
     "ticker": "ADANIENT.NS",
     "name": "ADANI ENTERPRISES LIMITED",
     "sector": "Energy",
-    "price": 2443.2,
-    "score": 42.27,
+    "price": 2423.9,
+    "score": 42.26,
     "category": "Non-Banking",
     "metrics": {
       "roe": 6.44,
       "roa": 2.58,
-      "pe": 52.08,
-      "pb": 3.37,
-      "ev_ebitda": 24.97,
+      "pe": 51.67,
+      "pb": 3.34,
+      "ev_ebitda": 24.81,
       "growth": 75.1,
       "margins": 13.59,
       "de": 114.0,
-      "momentum": 9.7
+      "momentum": 9.51
     },
     "rank": 46,
     "percentiles": {
@@ -1429,19 +1429,19 @@
     "ticker": "SBILIFE.NS",
     "name": "SBI LIFE INSURANCE CO LTD",
     "sector": "Financial Services",
-    "price": 1805.8,
-    "score": 39.26,
+    "price": 1804.1,
+    "score": 40.19,
     "category": "Non-Banking",
     "metrics": {
       "roe": 13.68,
       "roa": 0.35,
-      "pe": 68.25,
-      "pb": 8.83,
-      "ev_ebitda": 59.69,
+      "pe": 68.18,
+      "pb": 8.82,
+      "ev_ebitda": 59.4,
       "growth": 5.9,
       "margins": 2.45,
       "de": 0,
-      "momentum": -12.87
+      "momentum": -9.81
     },
     "rank": 47,
     "percentiles": {
@@ -1453,26 +1453,26 @@
       "growth": 12.2,
       "margins": 16.3,
       "de": 100.0,
-      "momentum": 20.4
+      "momentum": 22.4
     }
   },
   {
     "ticker": "HDFCLIFE.NS",
     "name": "HDFC LIFE INS CO LTD",
     "sector": "Financial Services",
-    "price": 604.9,
-    "score": 33.63,
+    "price": 612.65,
+    "score": 33.87,
     "category": "Non-Banking",
     "metrics": {
       "roe": 11.26,
       "roa": 0.39,
-      "pe": 63.88,
-      "pb": 6.93,
-      "ev_ebitda": 54.36,
+      "pe": 64.69,
+      "pb": 7.01,
+      "ev_ebitda": 54.65,
       "growth": 18.5,
       "margins": 2.35,
       "de": 16.0,
-      "momentum": -21.21
+      "momentum": -19.14
     },
     "rank": 48,
     "percentiles": {
@@ -1484,26 +1484,26 @@
       "growth": 44.9,
       "margins": 14.3,
       "de": 59.2,
-      "momentum": 8.2
+      "momentum": 10.2
     }
   },
   {
     "ticker": "INDIGO.NS",
     "name": "INTERGLOBE AVIATION LTD",
     "sector": "Industrials",
-    "price": 5765.5,
-    "score": 25.17,
+    "price": 5800.0,
+    "score": 25.42,
     "category": "Non-Banking",
     "metrics": {
       "roe": -60.12,
       "roa": 3.21,
-      "pe": 26.65,
-      "pb": 44.63,
-      "ev_ebitda": 29.02,
+      "pe": 26.81,
+      "pb": 44.9,
+      "ev_ebitda": 29.05,
       "growth": 25.9,
       "margins": 9.52,
       "de": 1739.0,
-      "momentum": 15.44
+      "momentum": 16.31
     },
     "rank": 49,
     "percentiles": {
@@ -1515,7 +1515,7 @@
       "growth": 75.5,
       "margins": 20.4,
       "de": 2.0,
-      "momentum": 75.5
+      "momentum": 77.6
     }
   }
 ]
