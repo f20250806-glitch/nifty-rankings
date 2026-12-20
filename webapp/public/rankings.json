@@ -102,7 +102,7 @@
     "metrics": {
       "roe": 13.88,
       "roa": 1.56,
-      "pe": 14.67,
+      "pe": 14.92,
       "pb": 1.89,
       "ev_ebitda": 0,
       "growth": 21.1,
@@ -114,7 +114,7 @@
     "percentiles": {
       "roe": 36.7,
       "roa": 6.1,
-      "pe": 81.6,
+      "pe": 79.6,
       "pb": 83.7,
       "ev_ebitda": 0.0,
       "growth": 61.2,
@@ -133,7 +133,7 @@
     "metrics": {
       "roe": 12.14,
       "roa": 5.09,
-      "pe": 5.52,
+      "pe": 5.48,
       "pb": 0.68,
       "ev_ebitda": 4.25,
       "growth": 25.6,
@@ -486,7 +486,7 @@
     "percentiles": {
       "roe": 51.0,
       "roa": 59.2,
-      "pe": 79.6,
+      "pe": 81.6,
       "pb": 73.5,
       "ev_ebitda": 24.5,
       "growth": 16.3,
@@ -1001,7 +1001,7 @@
     "metrics": {
       "roe": 8.33,
       "roa": 5.46,
-      "pe": 44.35,
+      "pe": 42.42,
       "pb": 3.63,
       "ev_ebitda": 25.69,
       "growth": -1.1,
@@ -1013,7 +1013,7 @@
     "percentiles": {
       "roe": 10.2,
       "roa": 42.9,
-      "pe": 28.6,
+      "pe": 32.7,
       "pb": 59.2,
       "ev_ebitda": 63.3,
       "growth": 2.0,
@@ -1137,7 +1137,7 @@
     "percentiles": {
       "roe": 95.9,
       "roa": 93.9,
-      "pe": 30.6,
+      "pe": 28.6,
       "pb": 6.1,
       "ev_ebitda": 69.4,
       "growth": 30.6,
@@ -1261,7 +1261,7 @@
     "percentiles": {
       "roe": 2.0,
       "roa": 20.4,
-      "pe": 32.7,
+      "pe": 30.6,
       "pb": 79.6,
       "ev_ebitda": 42.9,
       "growth": 69.4,
