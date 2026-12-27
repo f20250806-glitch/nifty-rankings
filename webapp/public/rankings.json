@@ -102,7 +102,7 @@
     "metrics": {
       "roe": 13.88,
       "roa": 1.56,
-      "pe": 14.79,
+      "pe": 14.54,
       "pb": 1.88,
       "ev_ebitda": 0,
       "growth": 21.1,
@@ -114,7 +114,7 @@
     "percentiles": {
       "roe": 36.7,
       "roa": 6.1,
-      "pe": 79.6,
+      "pe": 81.6,
       "pb": 83.7,
       "ev_ebitda": 0.0,
       "growth": 61.2,
@@ -846,7 +846,7 @@
     "metrics": {
       "roe": 11.69,
       "roa": 4.95,
-      "pe": 16.71,
+      "pe": 17.03,
       "pb": 1.9,
       "ev_ebitda": 8.06,
       "growth": 11.5,
